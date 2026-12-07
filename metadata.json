@@ -1,0 +1,6 @@
+{
+  "name": "Cap Carrière",
+  "description": "Assistant complet pour les chercheurs d'emploi : rédaction et relecture de CV, lettre de motivation, préparation d'entretien et simulateur de recruteur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

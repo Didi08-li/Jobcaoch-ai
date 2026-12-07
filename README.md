@@ -1,11 +1,30 @@
-<div align="center">
+# jobcoach-ai
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Assistant pour les chercheurs d'emploi : rédaction et structuration de CV, relecture et audit ATS, rédaction de lettre de motivation, préparation d'entretien (méthode STAR et pitch 60s) et simulateur de recruteur avec débriefing.
 
-  <h1>Built with AI Studio</h2>
+## Installation locale
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Installer les dépendances :
+   ```bash
+   npm install
+   ```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+2. Configurer les variables d'environnement :
+   Copier `.env.example` vers `.env` et renseigner votre clé API Gemini :
+   ```bash
+   cp .env.example .env
+   ```
+   ```env
+   GEMINI_API_KEY="votre_cle_api"
+   ```
 
-</div>
+3. Lancer le serveur de développement (Express + Vite sur le port 3000) :
+   ```bash
+   npm run dev
+   ```
+
+4. Compiler pour la production :
+   ```bash
+   npm run build
+   npm start
+   ```
